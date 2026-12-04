@@ -176,21 +176,16 @@ flowchart LR
 
 ## 📈 GitHub Activity
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Navin9-Sh&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%"/>
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" width="49%"/>
-
-<br/>
-
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="49%"/>
-<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="49%"/>
-
-<br/><br/>
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="100%"/>
+    </td>
+    <td width="50%" align="center">
+      <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="100%"/>
+    </td>
+  </tr>
+</table>
 
 ### 🐍 My contribution graph, being eaten by a snake
 
@@ -206,7 +201,7 @@ flowchart LR
 
 ## 🎯 What I'm Looking For
 
-**Java Software Engineer internship** (Remote or On-site) where I can build scalable, cloud-native microservices, work with Spring Boot, Kafka and AWS, and learn from experienced engineers.
+**Java Software Engineer internship/Full time Job** (Remote or On-site) where I can build scalable, cloud-native microservices, work with Spring Boot, Kafka and AWS, and learn from experienced engineers.
 
 <div align="center">
 
