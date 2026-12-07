@@ -87,11 +87,11 @@ public class NavinSharma implements BackendDeveloper {
 ### 📸 PixelVault: Full-Stack Photo Management Platform
 `Spring Boot` `Spring Security` `JPA/Hibernate` `PostgreSQL` `JWT` `Next.js` `Docker` `k6` `ImageKit`
 
-- 🔌 **27 REST endpoints** across **5 domains** with a **6-entity PostgreSQL schema** (Spring Data JPA / Hibernate)
-- 🔐 **Stateless JWT auth**: short-lived access tokens + **DB-backed rotating refresh tokens** via a custom Spring Security filter chain, BCrypt hashing, and **RBAC**
-- 🛡️ Centralized exception handling (`@ControllerAdvice`) and Bean Validation
-- ⚡ **k6 load test: 58 req/s at 50 users, 45 ms p95, 0% failures** (3,500+ requests)
-- 🎨 **9 ImageKit AI transformations** (background removal, generative fill, upscaling) with non-destructive editing that preserves originals
+-  **27 REST endpoints** across **5 domains** with a **6-entity PostgreSQL schema** (Spring Data JPA / Hibernate)
+-  **Stateless JWT auth**: short-lived access tokens + **DB-backed rotating refresh tokens** via a custom Spring Security filter chain, BCrypt hashing, and **RBAC**
+-  Centralized exception handling (`@ControllerAdvice`) and Bean Validation
+-  **k6 load test: 58 req/s at 50 users, 45 ms p95, 0% failures** (3,500+ requests)
+-  **9 ImageKit AI transformations** (background removal, generative fill, upscaling) with non-destructive editing that preserves originals
 
 <details>
 <summary><b>🔎 View authentication flow (interactive diagram)</b></summary>
@@ -125,12 +125,12 @@ sequenceDiagram
 ### 🌍 TerraVision: Satellite Land-Cover Classification Platform
 `Java 21` `Spring Boot 3` `PostgreSQL` `DJL` `PyTorch` `ResNet-50` `Flyway` `Testcontainers` `Prometheus` `Grafana` `Docker`
 
-- 🧠 Serves a fine-tuned **PyTorch ResNet-50 in-process via Deep Java Library**: **97.85% test accuracy** on EuroSAT (10 land-use classes)
-- 🔌 **14 REST endpoints** on a Spring Boot 3 (Java 21) backend
-- 🔐 JWT with **rotating refresh tokens (reuse detection)**, BCrypt, email verification, password reset, RBAC, **rate limiting & account lockout**
-- 🗄️ PostgreSQL + Flyway migrations; per-user history with filters & pagination; role-restricted **admin dashboard**
-- 🧪 **64 automated tests** (JUnit + Testcontainers) and a **GitHub Actions CI/CD** pipeline
-- 📈 **Prometheus metrics + Grafana dashboards**; load-tested at ~180 ms median latency
+-  Serves a fine-tuned **PyTorch ResNet-50 in-process via Deep Java Library**: **97.85% test accuracy** on EuroSAT (10 land-use classes)
+-  **14 REST endpoints** on a Spring Boot 3 (Java 21) backend
+-  JWT with **rotating refresh tokens (reuse detection)**, BCrypt, email verification, password reset, RBAC, **rate limiting & account lockout**
+-  PostgreSQL + Flyway migrations; per-user history with filters & pagination; role-restricted **admin dashboard**
+-  **64 automated tests** (JUnit + Testcontainers) and a **GitHub Actions CI/CD** pipeline
+-  **Prometheus metrics + Grafana dashboards**; load-tested at ~180 ms median latency
 
 <details>
 <summary><b>🔎 View system architecture (interactive diagram)</b></summary>
